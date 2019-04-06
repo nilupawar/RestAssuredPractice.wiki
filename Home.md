@@ -7,6 +7,7 @@ Welcome to the RestAssuredPractice wiki!
 
 
 **Example Class**
+
 _Example_LogBack_
           1. Prints status of configuration
           2. Logger pratice
