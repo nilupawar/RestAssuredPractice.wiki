@@ -13,7 +13,7 @@ Welcome to the RestAssuredPractice wiki!
 
 _Example_LogBack_
 
-          1. Prints status of configuration
+          1. Prints status of configuration using method printLogbackConfigStatus(this can be replaced by <configuration debug="true"> in logback file)
           2. Logger practice
 
 _Example_GetClassPath_
