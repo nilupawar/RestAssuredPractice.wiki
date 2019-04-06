@@ -15,3 +15,7 @@ _Example_LogBack_
 
           1. Prints status of configuration
           2. Logger practice
+
+_Example_GetClassPath_
+        
+          Prints class-path in current project 
