@@ -19,3 +19,9 @@ _Example_LogBack_
 _Example_GetClassPath_
         
           Prints class-path in current project 
+
+-------------------------------------------------------------------------------------------------------------
+**Cucumber test execution without Junit**
+-------------------------------------------------------------------------------------------------------------
+
+https://github.com/nilupawar/RestAssuredPractice/blob/master/src/test/java/com/nilesh/practice/NonJunitCucumberTestRunner.java
